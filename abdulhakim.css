@@ -297,3 +297,21 @@ header {
     align-items: center;
     gap: 20px;
 }
+.section4{
+    max-width: 1280px;
+    margin: auto;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    gap: 100px;
+    height: 520px;
+    background-color: #F4FBF8;
+}
+.s{
+    margin-top: 130px;
+}
+.sec4r{
+    width: 640px;
+    gap: 25px;
+}
