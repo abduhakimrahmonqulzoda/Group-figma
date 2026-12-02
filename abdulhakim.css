@@ -152,7 +152,7 @@ header {
 .div_for_section2{
     max-width: 1280px;
     margin: auto;
-    padding-top: 130px;
+    padding-top: 180px;
 }
 .div1_for_section2{
     display: flex;
@@ -230,4 +230,70 @@ header {
     width: 120px;
     height: 40px;
     border-radius: 280px;
+}
+.div1_for_section2 button:hover{
+    background-color: lightgray;
+    cursor: pointer;
+}
+.section3{
+    
+    max-width: 1280px;
+    margin: auto;
+    padding-top: 170px;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    gap: 30px;
+}
+.section3_left{
+    width: 411px;
+    height: 311px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: start;
+}
+.section3_left h1{
+    font-size: 40px;
+    color: #000000;
+    width: 420px;
+    font-family: "Open Sans";
+}
+.section3_left p{
+    color: #555555;
+    font-size: 16px;
+    width: 386px;
+    font-family: "Open Sans";
+}
+.section3_left button{
+        background-color: #24AB70;
+        padding: 16px 32px;
+        color: white;
+        border-radius: 35px;
+        font-size: 16px;
+        border: none;
+        margin-top: 30px;
+}
+.section3_left button:hover{
+    background-color: lightgray;
+    cursor: pointer;
+}
+.section3_right_div{
+    width: 193px;
+    height: 193px;
+    box-shadow: 0px 0px 3px 0px lightgray;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.section3_right{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
 }
