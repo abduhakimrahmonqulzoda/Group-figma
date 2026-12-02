@@ -366,10 +366,10 @@ input{
     max-width: 1200px;
     margin: auto;
     padding-left: 400px;
-    padding-right: 100px;
     display: flex;
     justify-content: space-between;
     margin-bottom: 50px;
+    width: 900px;
 }
 .h{
     display: flex;
